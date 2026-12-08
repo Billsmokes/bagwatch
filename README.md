@@ -16,6 +16,19 @@ templated; an LLM narration is attempted only if you set
 `OPENROUTER_API_KEY` + `OPENROUTER_MODEL`, and the template output stands
 whenever that call fails or is unset.
 
+## Demo
+
+🎥 Demo video (2:03): TODO — upload `demo-video.mp4` to YouTube / Loom / X
+and paste the link here.
+
+![Daily brief — wallet watch summary, $52.00 total](screenshots/1-brief.png)
+
+![BONK due-diligence memo — 53/100 HIGH RISK](screenshots/2-check-bonk.png)
+
+![Wallet watch — holdings scored, one alert](screenshots/3-watch.png)
+
+![USDC due-diligence memo — 48/100 CAUTION](screenshots/4-check-usdc.png)
+
 ## Quick start
 
 ```bash
