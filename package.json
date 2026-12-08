@@ -1,0 +1,1 @@
+{"description":"Solana wallet watchdog agent — due-diligence scoring, move explanations, scheduled briefs. Built for the Superteam Long Tail hackathon (AI Agents track).","engines":{"node":">=22"},"license":"MIT","name":"bagwatch","scripts":{"check":"node agent.mjs check","watch":"node agent.mjs watch"},"type":"module","version":"0.1.0"}
