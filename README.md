@@ -18,8 +18,7 @@ whenever that call fails or is unset.
 
 ## Demo
 
-🎥 Demo video (2:03): TODO — upload `demo-video.mp4` to YouTube / Loom / X
-and paste the link here.
+🎥 Demo video (2:03): https://youtu.be/JHxQtBSpzdI
 
 ![Daily brief — wallet watch summary, $52.00 total](screenshots/1-brief.png)
 
